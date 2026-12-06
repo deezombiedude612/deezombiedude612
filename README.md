@@ -4,7 +4,7 @@ I currently work as a teaching assistant at [National University of Singapore](h
 Prior to this, I lectured foundation and diploma level subjects part-time at [Taylor's College, Malaysia](https://college.taylors.edu.my) before obtaining my MSc in Cybersecurity from [Nanyang Technological University, Singapore](https://www.ntu.edu.sg/computing).
 My current interests revolve around software testing, software security, teaching, and curriculum development.
 I enjoy solving sudoku puzzles, web development as an occasional interest/pasttime, and playing casual games like Pokémon and Plants vs. Zombies (of which I'm an avid fan of), Rakuen, and Mr. Saitou, just to name a few.
-I may occasionally take time off to help friends and peers with their studies, or to pick up a new development skill.
+<!-- I may occasionally take time off to help friends and peers with their studies, or to pick up a new development skill. -->
 
 Very recently, I have also picked up reading as a way to cope with my fluctuating mood swings and distract me from being glued on screens for prolonged periods of time (themes preferred include Psychology, Christianity, Education).
 
@@ -29,12 +29,12 @@ Very recently, I have also picked up reading as a way to cope with my fluctuatin
 
 - 🦉 A friend's art portfolio website (currently hosted on Vercel, source code **NOT PUBLIC**)
 
-  Developed and now maintaining a (sort-of static) website for a Canadian art ~~student/~~ freelancer, using Next.JS + TypeScript + RadixUI (am working on a revision soon using DaisyUI instead).
+  Developed and now maintaining a (sort-of static) website for a Canadian ~~art student/~~ freelancer, using Next.JS + TypeScript + RadixUI (oh boy I love how it looks but the documentation was hot garbage). 
   Her website serves as a portfolio of artwork she has created and to contain art commission info.
   This was my first pro-bono project upon picking up React and Next.JS, and I am proud of what I was able to achieve!
   
-  Several years have passed since then, and I have intentions of revamping it.
-  Said friend has progressed on into a full-time job after graduating, so the revamp may actually be a huge overhaul.
+  Several years have passed since then, and I have intentions of revamping it (with DaisyUI this time).
+  Said friend has attained a full-time job after graduating in addition to her freelancing on the side, so the revamp may actually be a huge overhaul to match her current profile.
   I get really deflated these days, though.. gonna take it slow and perhaps ask for more details while I am at it.
 
   Reach out to me for more details.
