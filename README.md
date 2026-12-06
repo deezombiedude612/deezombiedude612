@@ -20,16 +20,22 @@ Very recently, I have also picked up reading as a way to cope with my fluctuatin
 - 📖 [My own almanac!](https://deezombiedude612.github.io/almanac)
 
   During my time teaching at Taylor's, I created websites to host practical work as well as some guides for my students.
-  Entering NUS as a TA, I initially had plans to resurrect the urge to create one for my students, but man do they already have everything all the students need (and man have I not enough energy to split myself into two these days).. this is very much on the backburner now.
-  To make it more intentional, though, I want to include what I have learnt while working at NUS and then some to make it really feel like a compilation of exercises I created and guides I have (it'll be easier to update as time goes on).
+  Now as a TA at NUS, I do not have that kind of stamina to maintain websites for subjects I do not currently lead since the behind-the-scenes work I do with the professors are already quite taxing to begin with.
+  Despite that, I feel like I owe it to myself for documenting what I have learned as well as push myself to come up with teaching material I may or may not use, but through which I get to challenge myself on what I actually know.
 
+  At the moment, it holds some of my past lab material from my time at Taylor's, as well as some extras.
+  One of which is a blog I think I will **finally** commit to this time, which contains reviews of all the books I have read so far among other things.
   If I decide to pursue a doctorate in the future, this may be how I'll document some of my learnings too.
 
 - 🦉 A friend's art portfolio website (currently hosted on Vercel, source code **NOT PUBLIC**)
 
-  Developed and now maintaining a (sort-of static) website for a Canadian art student/freelancer, using Next.JS + TypeScript + RadixUI (am working on a revision soon using DaisyUI instead).
+  Developed and now maintaining a (sort-of static) website for a Canadian art ~~student/~~ freelancer, using Next.JS + TypeScript + RadixUI (am working on a revision soon using DaisyUI instead).
   Her website serves as a portfolio of artwork she has created and to contain art commission info.
   This was my first pro-bono project upon picking up React and Next.JS, and I am proud of what I was able to achieve!
+  
+  Several years have passed since then, and I have intentions of revamping it.
+  Said friend has progressed on into a full-time job after graduating, so the revamp may actually be a huge overhaul.
+  I get really deflated these days, though.. gonna take it slow and perhaps ask for more details while I am at it.
 
   Reach out to me for more details.
 
@@ -52,6 +58,6 @@ Very recently, I have also picked up reading as a way to cope with my fluctuatin
 
 - [My Personal Site](https://henryheng612.com) 🧑🏻‍💻 -->
 
-<div style="" align="center">
-	<img src="assets/intro_idle.png" alt="Intro Image" style="width: 600px;">
+<div style="text-align: center;">
+	<img src="assets/snowtrap_reads.webp" alt="SnowTrap reading" style="width: 400px;">
 </div>
