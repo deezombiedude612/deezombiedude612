@@ -58,6 +58,6 @@ Very recently, I have also picked up reading as a way to cope with my fluctuatin
 
 - [My Personal Site](https://henryheng612.com) 🧑🏻‍💻 -->
 
-<div style="text-align: center;">
+<div style="text-align: center;" align="center">
 	<img src="assets/snowtrap_reads.webp" alt="SnowTrap reading" style="width: 400px;">
 </div>
